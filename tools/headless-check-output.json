@@ -1,0 +1,7 @@
+[
+  {
+    "kind": "navigationError",
+    "message": "net::ERR_CONNECTION_REFUSED at http://127.0.0.1:5173/",
+    "stack": "Error: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:5173/\n    at navigate (C:\\projects\\ECOLINK\\ECOLINK\\node_modules\\puppeteer-core\\lib\\cjs\\puppeteer\\cdp\\Frame.js:184:27)\n    at async Deferred.race (C:\\projects\\ECOLINK\\ECOLINK\\node_modules\\puppeteer-core\\lib\\cjs\\puppeteer\\util\\Deferred.js:36:20)\n    at async CdpFrame.goto (C:\\projects\\ECOLINK\\ECOLINK\\node_modules\\puppeteer-core\\lib\\cjs\\puppeteer\\cdp\\Frame.js:150:25)\n    at async CdpPage.goto (C:\\projects\\ECOLINK\\ECOLINK\\node_modules\\puppeteer-core\\lib\\cjs\\puppeteer\\api\\Page.js:572:20)\n    at async C:\\projects\\ECOLINK\\ECOLINK\\tools\\headless-check.cjs:34:5"
+  }
+]

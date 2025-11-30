@@ -1,0 +1,257 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@700&family=Quicksand:wght@500;700&family=Pacifico&family=Inter:wght@400;700&family=Playfair+Display:wght@700&family=Outfit:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Vinyl&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Titan+One&display=swap');
+
+:root {
+  font-family: 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --glass-bg: rgba(255, 255, 255, 0.18);
+  --glass-border: rgba(255, 255, 255, 0.35);
+  --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18);
+  --primary-green: #43ea7a;
+  --primary-green-dark: #1db954;
+  --primary-green-light: #a8ffce;
+}
+
+/* Cross-browser adjustments */
+html {
+  -webkit-text-size-adjust: 100%; /* Safari/old WebKit */
+  text-size-adjust: 100%; /* Standard */
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0ffe9 0%, #a8ffce 100%);
+  font-family: 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  color: #222;
+  transition: background 0.5s;
+
+  /* Selection support for Safari */
+  -webkit-user-select: text;
+  -ms-user-select: text;
+  user-select: text;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  font-weight: 700;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+.glass {
+  background: var(--glass-bg);
+  border-radius: 18px;
+  box-shadow: var(--glass-shadow);
+  border: 1.5px solid var(--glass-border);
+  backdrop-filter: blur(12px) saturate(120%);
+  -webkit-backdrop-filter: blur(12px) saturate(120%);
+  transition: box-shadow 0.3s, border 0.3s;
+  animation: glassBorder 3s infinite alternate;
+}
+
+button, .MuiButton-root {
+  border-radius: 12px !important;
+  transition: background 0.2s, box-shadow 0.2s, transform 0.15s;
+  box-shadow: 0 2px 8px 0 rgba(67, 234, 122, 0.08);
+}
+
+button:hover, .MuiButton-root:hover {
+  background: var(--primary-green-dark) !important;
+  color: #fff !important;
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 4px 16px 0 rgba(67, 234, 122, 0.18);
+}
+
+.MuiPaper-root, .glass-card {
+  background: var(--glass-bg) !important;
+  border-radius: 18px !important;
+  box-shadow: var(--glass-shadow) !important;
+  border: 1.5px solid var(--glass-border) !important;
+  backdrop-filter: blur(12px) saturate(120%) !important;
+  -webkit-backdrop-filter: blur(12px) saturate(120%) !important;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  background: #e0ffe9;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--primary-green-light);
+  border-radius: 8px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes glassBorder {
+  0% { border-color: var(--glass-border); }
+  50% { border-color: var(--primary-green-light); }
+  100% { border-color: var(--glass-border); }
+}
+
+.main-content {
+  padding-top: 84px;
+  padding-left: 12px;
+  padding-right: 12px;
+  padding-bottom: 32px;
+  /* max-width: 1200px; */
+  /* margin: 0 auto; */
+  box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+  .main-content {
+    padding-left: 4px;
+    padding-right: 4px;
+    padding-top: 70px;
+  }
+}
+
+.logo-text {
+  font-family: 'Titan One', cursive;
+  font-size: 2.4rem;
+  letter-spacing: 2px;
+  color: #1db954;
+  text-shadow: 0 2px 12px #a8ffce99, 0 1px 0 #fff;
+  font-weight: 700;
+  transition: color 0.2s, text-shadow 0.2s, transform 0.2s;
+}
+
+.logo-text:hover {
+  color: #43ea7a;
+  text-shadow: 0 4px 24px #43ea7a55, 0 2px 0 #fff;
+  transform: scale(1.08) rotate(-2deg);
+}
+
+.titan-one-regular {
+  font-family: "Titan One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 2px;
+  font-size: 2.6rem;
+  color: #1db954;
+  text-shadow:
+    1px 0 0 #1db954,
+    0 1px 0 #1db954,
+    -1px 0 0 #1db954,
+    0 -1px 0 #1db954,
+    2px 2px 8px #a8ffce55;
+}
+
+.titan-one-regular:focus, .logo-text:focus, .MuiButton-root:focus, .MuiButton-root:focus-visible, .MuiAvatar-root:focus, .MuiAvatar-root:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+@keyframes floatLeaf1 {
+  0% { transform: translateY(0) rotate(-6deg) scale(1); opacity: 0.85; }
+  50% { transform: translateY(-32px) rotate(6deg) scale(1.08); opacity: 1; }
+  100% { transform: translateY(0) rotate(-6deg) scale(1); opacity: 0.85; }
+}
+@keyframes floatLeaf2 {
+  0% { transform: translateY(0) rotate(8deg) scale(1); opacity: 0.8; }
+  50% { transform: translateY(-40px) rotate(-8deg) scale(1.12); opacity: 1; }
+  100% { transform: translateY(0) rotate(8deg) scale(1); opacity: 0.8; }
+}
+@keyframes floatLeaf3 {
+  0% { transform: translateY(0) rotate(-12deg) scale(1); opacity: 0.7; }
+  50% { transform: translateY(-24px) rotate(12deg) scale(1.1); opacity: 1; }
+  100% { transform: translateY(0) rotate(-12deg) scale(1); opacity: 0.7; }
+}
+.floating-leaf {
+  animation: floatLeaf1 5.5s ease-in-out infinite;
+}
+.floating-leaf2 {
+  animation: floatLeaf2 7.2s ease-in-out infinite;
+}
+.floating-leaf3 {
+  animation: floatLeaf3 6.1s ease-in-out infinite;
+}
+
+@keyframes floatLeaf4 {
+  0% { transform: translateY(0) rotate(10deg) scale(1); opacity: 0.8; }
+  50% { transform: translateY(-28px) rotate(-10deg) scale(1.09); opacity: 1; }
+  100% { transform: translateY(0) rotate(10deg) scale(1); opacity: 0.8; }
+}
+@keyframes floatLeaf5 {
+  0% { transform: translateY(0) rotate(-16deg) scale(1); opacity: 0.7; }
+  50% { transform: translateY(-36px) rotate(16deg) scale(1.13); opacity: 1; }
+  100% { transform: translateY(0) rotate(-16deg) scale(1); opacity: 0.7; }
+}
+@keyframes floatLeaf6 {
+  0% { transform: translateY(0) rotate(4deg) scale(1); opacity: 0.75; }
+  50% { transform: translateY(-18px) rotate(-4deg) scale(1.07); opacity: 1; }
+  100% { transform: translateY(0) rotate(4deg) scale(1); opacity: 0.75; }
+}
+.floating-leaf4 {
+  animation: floatLeaf4 6.7s ease-in-out infinite;
+}
+.floating-leaf5 {
+  animation: floatLeaf5 8.1s ease-in-out infinite;
+}
+.floating-leaf6 {
+  animation: floatLeaf6 5.9s ease-in-out infinite;
+}
+
+/* Compatibility: ensure invert filter works on Chrome Android (and WebKit) */
+.offline.inverted {
+  filter: invert(100%); /* standard: Chrome Android 53+, modern browsers */
+  -webkit-filter: invert(100%); /* older WebKit-based browsers */
+}

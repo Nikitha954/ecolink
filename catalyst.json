@@ -1,0 +1,17 @@
+{
+  "projectId": "",
+  "projectName": "ecolink-webapp",
+  "projectVersion": "1.0.0",
+  "client": {
+    "source": "ecolink",
+    "buildPath": "dist",
+    "buildCommand": "npm run build",
+    "plugin": "zcatalyst-cli-plugin-react"
+  },
+  "slate": [
+    {
+      "name": "ecolink-webapp",
+      "source": "C:\\projects\\ECOLINK\\ECOLINK\\dist"
+    }
+  ]
+}
